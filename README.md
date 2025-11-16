@@ -1,2 +1,2 @@
 # Amazon-Web-Page-Clone
-Amazon Web Page Clone and html and css language are used for making this.
+This is an Amazon Web Page Clone and html-css language are used for making this.
